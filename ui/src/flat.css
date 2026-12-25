@@ -1,0 +1,30 @@
+/* Shared look of the start screen, the save picker and the overview: flat black, hairlines, square corners, Barlow. */
+.flat-ui {
+  --fl-bg: #050505; --fl-panel: #0b0c0e; --fl-raised: #111216; --fl-pick: #16181c;
+  --fl-line: #1b1d21; --fl-line-2: #24262b; --fl-line-3: #36383f;
+  --fl-text: #f4f5f2; --fl-soft: #b5b7bd; --fl-muted: #858890;
+  --fl-action: #ff5a36; --fl-cyan: #48cce2; --fl-up: #54dc97; --fl-down: #f87171; --fl-warn: #f2b84b;
+  --fl-head: "Barlow Condensed", "Arial Narrow", sans-serif;
+  background: var(--fl-bg); color: var(--fl-text);
+  font: 400 15px/1.35 Barlow, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; letter-spacing: 0;
+}
+.flat-ui *, .flat-ui *::before, .flat-ui *::after { box-sizing: border-box; }
+.flat-ui :where(h1, h2, h3, p, ul, ol, dl, dd) { margin: 0; padding: 0; }
+.flat-ui :where(ul, ol) { list-style: none; }
+.flat-ui :where(button) { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.flat-ui button:disabled { cursor: default; opacity: .45; }
+.flat-ui :focus-visible { outline: 2px solid var(--fl-cyan); outline-offset: 2px; }
+.flat-ui .fl-crest { display: block; flex: none; object-fit: contain; }
+.flat-ui .fl-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 8px 24px;
+  border: 1px solid var(--fl-line-3); background: var(--fl-raised); color: var(--fl-text);
+  font: 600 18px/1.05 var(--fl-head); letter-spacing: .03em; text-transform: uppercase; text-align: center;
+  transition: background-color .12s, border-color .12s;
+}
+.flat-ui .fl-btn:hover:not(:disabled) { border-color: var(--fl-muted); }
+.flat-ui .fl-btn.is-primary { background: var(--fl-action); border-color: var(--fl-action); color: #0a0a0a; }
+.flat-ui .fl-btn.is-primary:hover:not(:disabled) { background: #ff7354; border-color: #ff7354; }
+.flat-ui .fl-btn.is-danger { border-color: #6b2525; color: #ff9c9c; }
+.flat-ui .fl-ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fl-scroll { overflow-y: auto; scrollbar-width: thin; scrollbar-color: #36383f transparent; }
+@media (prefers-reduced-motion: reduce) { .flat-ui * { transition: none !important; animation: none !important; } }

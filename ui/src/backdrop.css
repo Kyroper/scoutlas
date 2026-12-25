@@ -1,0 +1,24 @@
+/* Single backdrop (night only). Neutral black with a measured data grid, a left axis ruler and ghost series lines.
+   Replaces the atlas/pitch photo. Tint channel --bd-rgb is the hook for a future colour choice. */
+:root { --bd-rgb: 255, 255, 255; }
+html, html[data-scoutlas-theme], html:not([data-scoutlas-theme]) {
+  background-color: #0a0a0a !important;
+  background-image:
+    radial-gradient(ellipse 120% 100% at 50% 40%, transparent 55%, rgba(0, 0, 0, .5) 100%),
+    radial-gradient(ellipse 70% 45% at 50% 0%, rgba(var(--bd-rgb), .045), transparent 72%),
+    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20400'%20preserveAspectRatio='none'%3E%3Cg%20fill='none'%20stroke='white'%20stroke-linejoin='round'%3E%3Cpath%20vector-effect='non-scaling-stroke'%20stroke-width='1.25'%20stroke-opacity='.11'%20d='M0%20300%20C120%20290%20180%20240%20300%20250%20S480%20312%20600%20262%20S820%20150%20940%20172%20S1120%20122%201200%2092'/%3E%3Cpath%20vector-effect='non-scaling-stroke'%20stroke-width='1'%20stroke-opacity='.07'%20d='M0%20342%20C140%20332%20220%20300%20340%20306%20S520%20340%20640%20312%20S860%20232%20980%20246%20S1140%20202%201200%20182'/%3E%3Cpath%20vector-effect='non-scaling-stroke'%20stroke-width='1'%20stroke-opacity='.06'%20stroke-dasharray='2%207'%20d='M0%20372%20L1200%20372'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(to bottom, rgba(var(--bd-rgb), .26) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(var(--bd-rgb), .14) 1px, transparent 1px),
+    radial-gradient(circle at 0 0, rgba(var(--bd-rgb), .2) 1.2px, transparent 1.8px),
+    linear-gradient(to right, rgba(var(--bd-rgb), .05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(var(--bd-rgb), .05) 1px, transparent 1px),
+    linear-gradient(to right, rgba(var(--bd-rgb), .022) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(var(--bd-rgb), .022) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 100% 440px, 16px 120px, 8px 24px, 120px 120px, 120px 120px, 120px 120px, 24px 24px, 24px 24px !important;
+  background-position: 0 0, 0 0, left bottom, left top, left top, 0 0, 0 0, 0 0, 0 0, 0 0 !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat-y, repeat-y, repeat, repeat, repeat, repeat, repeat !important;
+  background-attachment: fixed !important;
+}
+html body .app-shell, html[data-scoutlas-theme] .app-shell, html:not([data-scoutlas-theme]) .app-shell { background-image: none !important; background-color: transparent !important; }
+html body::before, html body::after { display: none !important; }
+html body, html[data-scoutlas-theme] body, html:not([data-scoutlas-theme]) body { background: transparent !important; background-image: none !important; }

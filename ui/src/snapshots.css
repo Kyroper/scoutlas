@@ -1,0 +1,65 @@
+/* Snapshots: the saves of this career on the left, what changed between two of them on the right.
+   The frame, rail and tools come from watchlist.css (wb-). */
+.sn-list { border-top: 1px solid var(--fl-line-2); }
+.sn-save { display: flex !important; align-items: flex-start; justify-content: space-between; gap: 12px; width: 100%; padding: 14px 28px 14px 25px !important; border-left: 3px solid transparent !important; border-bottom: 1px solid var(--fl-line) !important; }
+.wb-page .sn-save:disabled { opacity: 1; }
+.sn-save:hover:not(:disabled) { background: #101114 !important; }
+.sn-save:focus-visible { outline-offset: -3px !important; }
+.sn-save.is-picked { border-left-color: var(--fl-action) !important; background: var(--fl-pick) !important; }
+.sn-save b { display: block; font: 600 22px/1.1 var(--fl-head); }
+.sn-save small { display: block; margin-top: 3px; }
+.sn-marks { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.sn-marks i { font-style: normal; font-size: 13px; font-weight: 600; color: var(--fl-soft); }
+.sn-marks .is-from { color: var(--fl-cyan); }
+.sn-marks .is-to { color: var(--fl-action); }
+
+.sn-select { position: relative; display: flex; align-items: center; gap: 12px; color: var(--fl-soft); }
+.wb-tools .sn-select select { appearance: none; min-width: 250px; padding: 0 36px 0 12px; }
+.sn-select svg { position: absolute; right: 12px; pointer-events: none; color: var(--fl-muted); }
+.sn-arrow { color: var(--fl-muted); }
+
+.sn-figures { flex: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-bottom: 1px solid var(--fl-line-2); }
+.sn-figures button { min-width: 0; padding: 20px 14px 17px 28px; border-right: 1px solid var(--fl-line); border-bottom: 3px solid transparent; }
+.sn-figures button + button { padding-left: 20px; }
+.sn-figures button:last-child { border-right: 0; }
+.sn-figures button:hover { background: #0e0f12; }
+.sn-figures button:focus-visible { outline-offset: -3px; }
+.sn-figures [aria-selected="true"] { border-bottom-color: var(--fl-action); background: var(--fl-pick); }
+.sn-figures b { display: block; font: 700 36px/1 var(--fl-head); }
+.sn-figures b.is-up { color: var(--fl-up); }
+.sn-figures span { display: block; margin-top: 6px; font-size: 15px; color: var(--fl-soft); }
+.sn-figures [aria-selected="true"] span { color: var(--fl-text); }
+.wb-page .sn-info { flex: none; padding: 11px 28px; border-bottom: 1px solid var(--fl-line); }
+
+.sn-rows { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
+.sn-row { display: grid !important; grid-template-columns: 44px minmax(0, 1fr) minmax(0, auto); align-items: center; gap: 14px; min-width: 0; min-height: 62px; padding: 0 28px !important; border-bottom: 1px solid var(--fl-line) !important; }
+.sn-row:nth-child(odd) { border-right: 1px solid var(--fl-line) !important; }
+button.sn-row:hover { background: #0e0f12 !important; }
+button.sn-row:focus-visible { outline-offset: -3px !important; }
+.sn-who { min-width: 0; }
+.sn-who b { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; }
+.sn-who small { display: block; margin-top: 2px; }
+.sn-rate { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.sn-rate svg, .sn-move svg { flex: none; align-self: center; color: var(--fl-muted); }
+.sn-rate > span { font: 500 20px/1 var(--fl-head); color: var(--fl-soft); }
+.sn-rate b { min-width: 20px; font: 600 24px/1 var(--fl-head); }
+.sn-rate em { min-width: 28px; font-style: normal; font-weight: 600; text-align: right; }
+.sn-rate .is-up { color: var(--fl-up); }
+.sn-rate .is-down { color: var(--fl-down); }
+.sn-move { display: flex; align-items: center; gap: 10px; min-width: 0; max-width: clamp(200px, 21vw, 420px); }
+.sn-move > span { min-width: 0; color: var(--fl-soft); }
+.sn-move b { min-width: 0; font-weight: 600; }
+
+@media (max-width: 1400px) {
+  .sn-save { padding-inline: 17px 20px !important; }
+  .sn-figures button, .sn-figures button + button { padding-inline: 14px 8px; }
+  .sn-figures b { font-size: 28px; }
+  .sn-figures span { font-size: 13px; }
+  .sn-row { padding-inline: 18px !important; }
+  .wb-tools .sn-select select { min-width: 200px; }
+}
+@media (max-width: 1150px) {
+  .sn-rows { grid-template-columns: minmax(0, 1fr); }
+  .sn-row:nth-child(odd) { border-right: 0 !important; }
+}
+.page.sn-page .wb-empty p { font-size: 16px; }

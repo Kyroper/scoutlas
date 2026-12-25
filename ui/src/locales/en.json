@@ -1,0 +1,229 @@
+{
+  "nav.overview": "Overview",
+  "nav.players": "Players",
+  "nav.my-team": "My Team",
+  "nav.watchlist": "Watchlist",
+  "nav.snapshots": "Snapshots",
+  "nav.health": "Data Health",
+  "header.subtitle": "Career scouting",
+  "header.searchPlaceholder": "Search players, clubs or IDs",
+  "header.fullSnapshot": "Full Snapshot",
+  "header.updating": "Updating…",
+  "header.miniUpdate": "Mini Update",
+  "header.reading": "Reading…",
+  "header.miniSub": "Fast diff · OVR/POT + transfers",
+  "header.exit": "Exit",
+  "header.closing": "Closing…",
+  "header.localReadOnly": "Local & read-only",
+  "header.shortcuts": "Shortcuts",
+  "header.newerSave": "Newer save detected",
+  "header.previewMini": "Preview Mini Update",
+  "header.dismiss": "Dismiss",
+  "ov.compareSnapshots": "Compare snapshots",
+  "ov.openMyTeam": "Open My Team",
+  "ov.openWatchlist": "Open board",
+  "ov.regenSpotlight": "Regen / Pre-gen radar",
+  "ov.futureFirstTeam": "Future first team",
+  "ov.allPlayers": "All players",
+  "ov.expiringOwn": "Expiring this season",
+  "ov.topRisers": "Top risers",
+  "ov.noWatchlist": "Pin players to your Watchlist to track their OVR, POT, club and contract changes here.",
+  "ov.noMovers": "Import another snapshot or run a Mini Update to track rating changes in your squad.",
+  "cmp.compare": "Compare",
+  "cmp.add": "Compare",
+  "cmp.added": "In compare",
+  "cmp.trayTitle": "Compare tray",
+  "cmp.clear": "Clear",
+  "cmp.close": "Close",
+  "cmp.needTwo": "Add at least 2 players to compare side by side.",
+  "cmp.onlyDiff": "Only differences ≥ 5",
+  "cmp.allAttrs": "All attributes",
+  "cmp.catPhysical": "Physical",
+  "cmp.catMental": "Mental",
+  "cmp.catTechnical": "Technical",
+  "cmp.catGk": "Goalkeeping",
+  "cmp.summary": "Profile & contract",
+  "cmp.coreStats": "Card stats",
+  "cmp.playstyles": "PlayStyles & traits",
+  "cmp.detailedAttrs": "Detailed attributes",
+  "cmp.openProfile": "Profile",
+  "cmp.maxReached": "Compare tray holds up to 4 players.",
+  "sim.title": "Similar players",
+  "sim.subtitle": "Position-weighted 34-attribute similarity (COMPUTED). Find younger, cheaper or expiring alternatives.",
+  "sim.younger": "Younger",
+  "sim.lowerWage": "Lower wage",
+  "sim.expiring": "Expiring",
+  "sim.samePos": "Same position",
+  "sim.pot80": "POT 80+",
+  "sim.empty": "No similar players match the active quick filters.",
+  "sim.match": "Match",
+  "posfit.title": "Position fit estimates",
+  "posfit.note": "HEURISTIC — estimated from 34 attributes using standard position weights. Not stored in the save.",
+  "tb.title": "Transfer board",
+  "tb.subtitle": "Live target tracking with notes, priorities, OVR/POT changes since pinning, and instant compare.",
+  "tb.exportCsv": "Export CSV",
+  "tb.copyMd": "Copy Markdown",
+  "tb.copied": "Copied!",
+  "tb.compareSelected": "Compare targets",
+  "tb.notePlaceholder": "Add scouting note…",
+  "tb.allPriorities": "All tags",
+  "tb.allPositions": "All positions",
+  "tb.notVisible": "No longer visible",
+  "prio.NONE": "No tag",
+  "prio.PRIMARY": "1st Choice",
+  "prio.BACKUP": "Backup",
+  "prio.JANUARY": "Jan Target",
+  "prio.FREE": "Free / Bosman",
+  "prio.LOAN": "Loan Target",
+  "opp.preContract": "Pre-contract only (Age 23+)",
+  "dev.title": "Squad development",
+  "dev.rising": "Rising OVR",
+  "dev.falling": "Falling OVR",
+  "dev.potChanges": "Dynamic POT",
+  "dev.u23Growth": "U23 high growth",
+  "dev.aging": "30+ watch",
+  "dev.all": "All squad",
+  "dev.singleSnap": "Only one snapshot recorded so far. Run a Mini Update or import a later save to track progression curves.",
+  "sea.title": "Season & tenure report",
+  "sea.arrivals": "Arrivals",
+  "sea.promotions": "Academy",
+  "sea.departures": "Departures",
+  "sea.netFlow": "Net squad flow",
+  "sea.wageBill": "Weekly wage bill",
+  "sea.avgAge": "Avg age",
+  "sea.expiringTitle": "Contracts expiring this season",
+  "sea.noExpiring": "No first-team contracts expire at the end of this season.",
+  "sea.matchNote": "Only verified snapshot and transfer facts are shown here.",
+  "roles.title": "Player Roles (Role+ / Role++)",
+  "roles.short": "Player Roles",
+  "roles.note": "COMPUTED from CZUM.role1..9 (1..49 = Role+, 101..149 = Role++).",
+  "usage.title": "Recent match usage",
+  "usage.matches": "matches",
+  "usage.verifiedNote": "Match appearances, minutes and ratings are decoded directly from the save's db0.TtHG table (VERIFIED).",
+  "usage.apps": "Apps (S+Sub)",
+  "usage.minutes": "Minutes",
+  "usage.avgRating": "Avg rating",
+  "usage.unused": "Unused in this stretch",
+  "kb.title": "Keyboard shortcuts & preferences",
+  "kb.autoOpen": "Open last used career automatically on launch",
+  "kb.language": "Interface language",
+  "foot.right": "Right",
+  "foot.left": "Left",
+  "foot.rightShort": "R",
+  "foot.leftShort": "L",
+  "{count} snapshots": {
+    "one": "{count} snapshot",
+    "other": "{count} snapshots"
+  },
+  "{count} players": {
+    "one": "{count} player",
+    "other": "{count} players"
+  },
+  "{count} filters": {
+    "one": "{count} filter",
+    "other": "{count} filters"
+  },
+  "{count} points": {
+    "one": "{count} point",
+    "other": "{count} points"
+  },
+  "{count} fields": {
+    "one": "{count} field",
+    "other": "{count} fields"
+  },
+  "{count} games": {
+    "one": "{count} game",
+    "other": "{count} games"
+  },
+  "{count} movements": {
+    "one": "{count} movement",
+    "other": "{count} movements"
+  },
+  "{count} PLAYERS": {
+    "one": "{count} PLAYER",
+    "other": "{count} PLAYERS"
+  },
+  " ({count} days)": {
+    "one": " ({count} day)",
+    "other": " ({count} days)"
+  },
+  "players have a short or incomplete name. Their ratings and clubs are not affected.": {
+    "one": "player has a short or incomplete name. Their ratings and club are not affected.",
+    "other": "players have a short or incomplete name. Their ratings and clubs are not affected."
+  },
+  "players have no name and are shown by ID.": {
+    "one": "player has no name and is shown by ID.",
+    "other": "players have no name and are shown by ID."
+  },
+  "players have no {label}.": {
+    "one": "player has no {label}.",
+    "other": "players have no {label}."
+  },
+  "{count} changes involve a 75+ rating": {
+    "one": "{count} change involves a 75+ rating",
+    "other": "{count} changes involve a 75+ rating"
+  },
+  "{count} players were already at {clubName} on {date}, when Scoutlas first read this club.": {
+    "one": "{count} player was already at {clubName} on {date}, when Scoutlas first read this club.",
+    "other": "{count} players were already at {clubName} on {date}, when Scoutlas first read this club."
+  },
+  "{count} recorded progression points across this branch.": {
+    "one": "{count} recorded progression point across this branch.",
+    "other": "{count} recorded progression points across this branch."
+  },
+  "This removes the career and its {count} snapshots from Scoutlas.": {
+    "one": "This removes the career and its {count} snapshot from Scoutlas.",
+    "other": "This removes the career and its {count} snapshots from Scoutlas."
+  },
+  "{count} players detected": {
+    "one": "{count} player detected",
+    "other": "{count} players detected"
+  },
+  "FEATURED IN LAST {count} MATCHES": {
+    "one": "FEATURED IN LAST {count} MATCH",
+    "other": "FEATURED IN LAST {count} MATCHES"
+  },
+  " · {count} SAVES MERGED": {
+    "one": " · {count} SAVE MERGED",
+    "other": " · {count} SAVES MERGED"
+  },
+  "{count} saves in this career.": {
+    "one": "{count} save in this career.",
+    "other": "{count} saves in this career."
+  },
+  "sn.from": "From",
+  "sn.to": "To",
+  "dlg.save": "Save",
+  "{count} days ahead": {
+    "one": "{count} day ahead",
+    "other": "{count} days ahead"
+  },
+  "{count} days behind": {
+    "one": "{count} day behind",
+    "other": "{count} days behind"
+  },
+  "{count} of them are ahead of {career}.": {
+    "one": "{count} of them is ahead of {career}.",
+    "other": "{count} of them are ahead of {career}."
+  },
+  "{count} career files in the FC 27 save folder.": {
+    "one": "{count} career file in the FC 27 save folder.",
+    "other": "{count} career files in the FC 27 save folder."
+  },
+  "{count} moves": {
+    "one": "{count} move",
+    "other": "{count} moves"
+  },
+  "{count} candidates": {
+    "one": "{count} candidate",
+    "other": "{count} candidates"
+  },
+  "{count} careers are waiting in your FC 27 save folder. You can add the others later.": {
+    "one": "It was in your FC 27 save folder. Change the name if you like and start.",
+    "other": "We found {count} careers in your FC 27 save folder. You can add the others later."
+  },
+  "{count} old save copies are no longer needed ({size}).": {
+    "one": "{count} old save copy is no longer needed ({size}).",
+    "other": "{count} old save copies are no longer needed ({size})."
+  }
+}

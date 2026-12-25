@@ -1,0 +1,53 @@
+/* Data health: which career on the left, where values come from in the middle, names, disk and technical facts on the right.
+   The frame and rail come from watchlist.css (wb-). */
+.wb-page .dh-facts { padding-top: 0 !important; }
+.wb-page .dh-facts > div:first-child { border-top: 1px solid var(--fl-line-2); }
+.dh-facts dd { min-width: 0; }
+.dh-block { padding: 28px; border-bottom: 1px solid var(--fl-line-2); }
+.dh-block:last-child { border-bottom: 0; }
+.page.dh-page h2 { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.dh-page h2 small { font-family: Barlow, "Segoe UI", sans-serif; font-weight: 500; letter-spacing: 0; text-transform: none; }
+
+.dh-bar { display: flex; gap: 3px; height: 10px; }
+.dh-bar i { min-width: 6px; }
+.dh-page :is(.dh-bar, .dh-tier-head) i.read { background: var(--fl-text); }
+.dh-page :is(.dh-bar, .dh-tier-head) i.calc { background: var(--fl-cyan); }
+.dh-page :is(.dh-bar, .dh-tier-head) i.missing { background: var(--fl-line-3); }
+.dh-tiers > div { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 28px; padding: 20px 0; border-bottom: 1px solid var(--fl-line); }
+.dh-tiers > div:last-child { padding-bottom: 0; border-bottom: 0; }
+.dh-tier-head { display: flex; align-items: flex-start; gap: 16px; }
+.dh-tier-head > b { flex: none; min-width: 42px; font: 700 40px/.95 var(--fl-head); }
+.page.dh-page h3 { display: flex; align-items: center; gap: 9px; font: 600 16px/1.3 Barlow, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none; color: var(--fl-text); }
+.dh-tier-head h3 i { flex: none; width: 10px; height: 10px; }
+.dh-tier-head small { display: block; margin-top: 2px; }
+.dh-tiers ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 6px 20px; }
+.dh-tiers li { font-size: 15px; }
+
+.dh-gaps li { display: flex; align-items: baseline; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--fl-line); }
+.dh-gaps li:last-child { padding-bottom: 0; border-bottom: 0; }
+.dh-gaps li b { flex: none; min-width: 58px; font: 600 24px/1 var(--fl-head); }
+.dh-gaps li.is-warn, .wb-page .dh-panel p.is-warn { color: var(--fl-warn); }
+.dh-rules dl > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--fl-line); }
+.dh-rules dl > div:last-child { padding-bottom: 0; border-bottom: 0; }
+.dh-rules dt { font-size: 14px; font-weight: 600; }
+.dh-rules dd { max-width: 92ch; color: var(--fl-soft); }
+
+.dh-side { flex: 0 0 clamp(330px, 25vw, 480px); border-left: 1px solid var(--fl-line-2); background: var(--fl-panel); }
+.page.dh-page p { font-size: 15px; line-height: 1.45; }
+.dh-panel dl { margin-top: 14px !important; }
+.dh-panel dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--fl-line); }
+.dh-panel dt { color: var(--fl-soft); }
+.dh-panel dd { font-weight: 600; }
+.dh-act { margin-top: 18px; }
+.dh-act > span { display: block; color: var(--fl-soft); }
+.dh-act .fl-btn { width: 100%; min-height: 46px; margin-top: 14px; font-size: 17px; }
+.dh-panel > p + p, .dh-act + p { margin-top: 14px; }
+.dh-tech dl > div { padding: 9px 0; border-bottom: 1px solid var(--fl-line); }
+.dh-tech dl > div:last-child { border-bottom: 0; }
+.dh-tech dt { font-size: 13px; color: var(--fl-muted); }
+.dh-tech dd { margin-top: 2px; font-size: 14px; color: var(--fl-soft); overflow-wrap: anywhere; }
+
+@media (max-width: 1500px) {
+  .dh-block { padding: 22px 20px; }
+  .dh-tiers > div { grid-template-columns: 1fr; gap: 14px; }
+}

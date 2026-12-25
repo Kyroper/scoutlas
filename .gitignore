@@ -1,0 +1,42 @@
+# Build and packaging outputs
+.build/
+build/
+dist/
+*.egg-info/
+*.exe
+
+# Dependencies and caches
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.pnpm-store/
+
+# User workspaces, save files, databases and logs
+.scoutlas/
+data/
+CmMgr*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite.gz
+*.snapshot
+*.log
+.env
+*.env
+.env.*
+
+# Game files are never part of this repository
+fc27_reference_resources/
+*.cas
+*.db
+*.db.gz
+
+# Working notes and design drafts
+docs/internal/
+AGENTS.md
+HANDOFF.md
+PRODUCT.md
+README_NEON.md
+ui/prototype-*.png
+ui/redesign-*.png

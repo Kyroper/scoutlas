@@ -1,0 +1,23 @@
+{
+  "schemas": [
+    {
+      "id": "fc26-cmmgr-structural-v1",
+      "description": "Initial FC26 CmMgr structural schema; semantic fields are not enabled.",
+      "fingerprints": [
+        "a47bc9269c23f3173409d7b50d565456ade7722505c620957946f00f9aebdc7b",
+        "1f8c6238bca3a3c036c816de38274700001e490368f2b9afd0bc6a48417b3965",
+        "4fabc530d062e04eea4ac7bccc34bf6deaacf39e43957cbdede722225b2cfa82"
+      ],
+      "required_tables": [
+        "CZUM",
+        "Knen",
+        "RrqT",
+        "lyxL",
+        "mPrV",
+        "onMQ"
+      ],
+    "semantic_fields_enabled": true,
+    "semantic_manifest": "schemas/fc26_fields.json"
+    }
+  ]
+}

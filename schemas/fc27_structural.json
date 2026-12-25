@@ -1,0 +1,24 @@
+{
+  "schemas": [
+    {
+      "id": "fc27-cmmgr-structural-v1",
+      "description": "FC27 CmMgr structural schema. Field descriptors are injected from fc27_layout.json (FC26 bit_offsets confirmed identical). DB1 table headers have no stored field descriptors; rec_sizes are hardcoded (CZUM=144, lyxL=142, Knen=304).",
+      "fingerprints": [
+        "1d69a24c2709ed630f922859dd32510f7b7de29a5eadf3b505aef4081b4db436",
+        "ea11337c8d38fea53ab50e9527bd47a071a67b0f20142ec70379e895d364f2ff",
+        "64923439fb777d7ab572e42bd85ba3d4b256f80c1a7acc7efe501ede1ae9cc31",
+        "7dc9859b03067425a375f13c2afd82287f0d3f2c2da48c76855f656350480a33",
+        "860c8857b4b08787733f54a39a98f020999f2565c6986a90bca05a27762806a7",
+        "29f17a13a8b99c77052472a15de0a6ec66c857263a1a6fc674913155a819f5ca",
+        "c2acf76f4ff453c0cd9312c546019dce355a98072babb6c94cc7bcb92e397c88"
+      ],
+      "required_tables": [
+        "CZUM",
+        "lyxL",
+        "onMQ"
+      ],
+      "semantic_fields_enabled": true,
+      "semantic_manifest": "schemas/fc27_fields.json"
+    }
+  ]
+}
